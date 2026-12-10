@@ -38,6 +38,8 @@ Personal agent skill collection for AI coding agents — problem discovery, cogn
 <!-- GitHub 통계 -->
 ## 📊 GitHub Stats
 
+[![epicsagas on GitRanks: profile](https://gitranks.com/badge/user/epicsagas/profile-card.svg)](https://gitranks.com/profile/epicsagas)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=epicsagas&theme=tokyonight">
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=epicsagas&theme=github">
